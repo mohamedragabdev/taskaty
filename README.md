@@ -1,34 +1,37 @@
 # 📝 Taskaty (تاسكاتي)
 
-**Taskaty** هو تطبيق متكامل لإدارة المهام وتنظيم الوقت، مصمم لمساعدتك على زيادة إنتاجيتك وترتيب جدولك اليومي بسهولة وسلاسة. يتميز المشروع بأنه تحت التطوير المستمر حيث يتم إضافة ميزات وتحسينات جديدة بشكل دوري.
+**Taskaty** هو تطبيق متكامل لإدارة المهام وتنظيم الإنتاجية اليومية وتتبع سير العمل (Workflow). تم بناء المشروع ليكون مرناً وديناميكياً، حيث يتم تحديثه وإضافة أدوات وميزات برمجية جديدة له باستمرار.
+
+**Taskaty** is a comprehensive task management and productivity application designed to help individuals and teams organize daily tasks, track efficiency, and manage workflows. The project is dynamic and continuously updated with new features.
 
 ---
 
 ## 🌍 Language / اللغة
-* [English Version](#english)
 * [النسخة العربية](#arabic)
+* [English Version](#english)
 
 ---
 
-<a name="english"></a>
-## 🇬🇧 English
+<a name="arabic"></a>
+## 🇸🇦 النسخة العربية
 
-### 🚀 About The Project
-Taskaty is a comprehensive Task Management application built to help users organize their daily activities, track progress, and boost productivity. The project is dynamic, with continuous updates, new features, and ongoing refactoring to ensure top-notch performance and user experience.
+### 🚀 عن المشروع
+تاسكاتي هو أداة تنظيمية تم تطويرها لمساعدة المستخدمين على ترتيب جدولهم اليومي، ومراقبة مستوى إنجازهم بسهولة. يركز المشروع على تقديم تجربة مستخدم سلسة مع بنية برمجية قابلة للتوسع لإضافة ميزات جديدة كل فترة.
 
-### ✨ Features
-* 📂 **Task Categorization:** Group your tasks into categories or projects.
-* 🕒 **Time Management:** Set deadlines, reminders, and due dates.
-* 📊 **Progress Tracking:** Monitor completed vs. pending tasks easily.
-* 🛡️ **User-Friendly Interface:** Clean, intuitive, and responsive design.
-* 🔄 **Continuous Updates:** New tools and features are added regularly.
+### ✨ المميزات الحالية (Core Features)
+* 🔐 **نظام صلاحيات ومستخدمين (Authentication):** إمكانية إنشاء حساب وتسجيل الدخول لتأمين بياناتك.
+* 📝 **إدارة كاملة للمهام (CRUD Operations):** إضافة، تعديل، عرض، وحذف المهام بكل سهولة.
+* 📂 **التصنيف والترتيب (Categorization):** تنظيم المهام وتوزيعها بناءً على نوع المشروع أو القسم.
+* ⚠️ **تحديد الأولويات (Priority Setting):** إعطاء تقييم لأهمية المهمة (عالية، متوسطة، منخفضة) لمعرفة ما يجب إنجازه أولاً.
+* 📊 **تتبع الحالة (Status Tracking):** متابعة حالة المهمة الحالية (قيد الانتظار، جاري العمل عليها، مكتملة).
+* 🔄 **تطوير مستمر:** يتم إضافة أدوات وتحسينات جديدة للمشروع بشكل دوري.
 
-### 🛠️ Tech Stack (Modify based on your actual tech stack)
-* **Frontend:** [e.g., HTML, CSS, JavaScript / React / Flutter]
-* **Backend:** [e.g., Node.js / Python / PHP]
-* **Database:** [e.g., MongoDB / MySQL / PostgreSQL]
+### 🛠️ التقنيات المستخدمة (Tech Stack)
+*قم بتحديث هذا القسم بالتقنيات الفعلية المستخدمة في الكود (مثل: Node.js, React, Flutter, Python, Firebase, MySQL... إلخ):*
+* **الواجهة الأمامية / الخلفية:** [تكتب هنا لغات البرمجة وأطر العمل]
+* **قاعدة البيانات:** [تكتب هنا قاعدة البيانات المستخدمة]
 
-### ⚙️ Installation & Setup
-1. Clone the repository:
+### ⚙️ طريقة التشغيل والتثبيت (Installation)
+1. قم بعمل Clone للمستودع:
    ```bash
    git clone [https://github.com/mohamedragabdev/taskaty.git](https://github.com/mohamedragabdev/taskaty.git)
